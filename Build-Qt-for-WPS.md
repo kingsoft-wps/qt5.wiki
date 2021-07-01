@@ -21,6 +21,7 @@ System Requirements
         clang 12.0.0
 
 Getting the source code
+
     mkdir qt5
     git clone https://github.com/kingsoft-wps/qt5.git -b 5.12.10-kso source
     cd source
@@ -28,6 +29,7 @@ Getting the source code
 
 
 Configuring and Building
+
     mkdir build
     cd build
 
