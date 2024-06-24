@@ -6,7 +6,7 @@ System Requirements
         Git 2.19
 
     Windows
-        Visual Studio 2019 16.4.12(Windows 10 SDK 18362)
+        Visual Studio 2019 16.11.34(Windows 10 SDK 18362)
 
     Linux/X11
     	(Before installing the dependent libraries, You must put some 'source' URIs in your sources.list)
@@ -15,7 +15,7 @@ System Requirements
         sudo apt-get install libxcb-xinerama0-dev
         sudo apt-get install libssl-dev libsqlite3-dev libxslt-dev ruby ruby-dev libjpeg-dev libpng12-dev
         sudo apt-get install uuid-dev libpulse-dev libbz2-dev libffi-dev python3-tk tk-dev libgtk-3-dev libxkbcommon-x11-dev
-        clang 9.0.0
+        clang 15.0.0
 
     mac
         clang 12.0.0
@@ -23,7 +23,7 @@ System Requirements
 Getting the source code
 
     mkdir qt5
-    git clone https://github.com/kingsoft-wps/qt5.git -b 5.12.10-kso source
+    git clone https://github.com/kingsoft-wps/qt5.git -b 5.12.12-kso source
     cd source
     git submodule update --init qtbase qtimageformats qtsvg qttools qtmultimedia qtwinextras qtx11extras qtmacextras qtdeclarative qtgraphicaleffects qtquickcontrols2 qtxmlpatterns
 
